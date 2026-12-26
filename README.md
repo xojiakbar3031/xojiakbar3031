@@ -1,52 +1,115 @@
-### Hi, I'm Xojiakbar Saydullayev 👋
+<a href="https://xojiakbar3031.github.io/portfolio-pro/"><img src="assets/banner.webp" alt="Xojiakbar Saydullayev, AI engineer and frontend developer"></a>
 
-**AI Engineer & Frontend Developer** from Uzbekistan. I build LLM-powered tools and
-fast, responsive web apps, and I'm **open to freelance work**.
+I build 3D websites, AI tools and Telegram apps for businesses. Based in Uzbekistan, open to freelance work. Interfaces in Uzbek, Russian and English.
 
-🌐 **Portfolio:** https://xojiakbar3031.github.io/portfolio-pro/
+**[Portfolio](https://xojiakbar3031.github.io/portfolio-pro/)** · **[Telegram](https://t.me/FEL1X333)**
 
-- 🤖 **AI**: LLM agents with tool calling, speech-to-text pipelines (Whisper),
-  summarization, Telegram bots and automations
-- 💻 **Frontend**: Next.js, React, TypeScript, Tailwind CSS, accessible and responsive UI
-- 🌍 Products in **Uzbek, Russian and English**, including local-language AI that
-  understands Uzbek speech
+## Websites
 
----
+<table>
+<tr>
+<td width="50%" valign="top">
 
-#### ⭐ Featured projects
+<a href="https://xojiakbar3031.github.io/angren-city/"><img src="assets/angren-city.webp" alt="Angren City"></a>
 
-| Project | What it is | Stack |
-|---|---|---|
-| [**uzbek-voice-agent**](https://github.com/xojiakbar3031/uzbek-voice-agent) | Windows voice assistant that understands Uzbek. Offline Whisper speech recognition plus an LLM agent that opens apps, controls media, sends Telegram messages and replies out loud | Python · faster-whisper · Groq / Gemini function calling · Telethon |
-| [**audio-to-notes**](https://github.com/xojiakbar3031/audio-to-notes) | Record or upload audio and get a transcript plus structured Markdown notes (summary, key points, action items). Handles recordings of any length | Next.js 16 · TypeScript · Groq Whisper + Llama · Web Audio API |
-| [**forex-news-bot**](https://github.com/xojiakbar3031/forex-news-bot) | 24/7 Telegram bot for high-impact US economic releases (CPI, NFP, FOMC) with reminders and actual vs forecast, plus crypto price and news alerts | Python · python-telegram-bot · pytest |
-| [**city-library-platform**](https://github.com/xojiakbar3031/city-library-platform) | Library website with a searchable catalog, online membership applications and a staff admin panel behind HMAC-signed sessions | Next.js 16 · TypeScript · Tailwind CSS 4 |
-| [**youtube-clone**](https://github.com/xojiakbar3031/youtube-clone) · [live](https://xojiakbar3031.github.io/youtube-clone/) | YouTube-style SPA with real videos, search, categories, a watch page, likes, subscriptions, comments and history | React 18 · Vite · hash routing |
-| [**streamvibe**](https://github.com/xojiakbar3031/streamvibe) · [live](https://xojiakbar3031.github.io/streamvibe/) | Streaming-platform UI fed by live TVMaze data: genres, top 10, search and a show details dialog | Vanilla JS · HTML · CSS |
+**Angren City**<br>
+A 3D housing district that builds itself as you scroll, then shows the view from any floor. Unofficial concept. Three.js
 
----
+[Live](https://xojiakbar3031.github.io/angren-city/) · [Code](https://github.com/xojiakbar3031/angren-city)
 
-#### 🛠 Tech I use
+</td>
+<td width="50%" valign="top">
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?logo=tailwindcss&logoColor=38BDF8)
-![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
-![OpenAI API](https://img.shields.io/badge/LLM_APIs-Groq_·_Gemini_·_OpenAI-412991)
-![Whisper](https://img.shields.io/badge/Speech-Whisper-FF6F00)
-![Telegram](https://img.shields.io/badge/Telegram_Bots-26A5E4?logo=telegram&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+<a href="https://xojiakbar3031.github.io/ohor/"><img src="assets/ohor.webp" alt="OHOR"></a>
 
----
+**OHOR**<br>
+A 3D menswear shop concept: a wardrobe that opens on scroll and an outfit builder. Three.js
 
-#### 💼 What I can do for you
+[Live](https://xojiakbar3031.github.io/ohor/) · [Code](https://github.com/xojiakbar3031/ohor)
 
-- AI features in your product: chat assistants, document and audio summarization,
-  voice interfaces, LLM tool calling
-- Telegram bots and automations: notifications, parsers, integrations with any API
-- Landing pages, dashboards and admin panels in Next.js / React that work well on phones
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-📫 Message me on GitHub or open an issue on any repo to get in touch.
+<a href="https://xojiakbar3031.github.io/streamvibe/"><img src="assets/streamvibe.webp" alt="StreamVibe"></a>
+
+**StreamVibe**<br>
+Streaming catalogue with live TVMaze data, top 10 and search. Plain JavaScript
+
+[Live](https://xojiakbar3031.github.io/streamvibe/) · [Code](https://github.com/xojiakbar3031/streamvibe)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://xojiakbar3031.github.io/youtube-clone/"><img src="assets/youtube-clone.webp" alt="YouTube Clone"></a>
+
+**YouTube Clone**<br>
+Video app with search, a watch page, subscriptions and history. React, Vite
+
+[Live](https://xojiakbar3031.github.io/youtube-clone/) · [Code](https://github.com/xojiakbar3031/youtube-clone)
+
+</td>
+</tr>
+</table>
+
+## AI and Telegram
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<img src="assets/fitness-miniapp.webp" alt="Fitness Mini App">
+
+**Fitness Mini App**<br>
+Telegram app for a gym: entry by a rotating QR code, memberships, payments, admin panel. Cloudflare
+
+Client work, private code
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/xojiakbar3031/uzbek-voice-agent"><img src="assets/uzbek-voice-agent.webp" alt="Uzbek Voice Agent"></a>
+
+**Uzbek Voice Agent**<br>
+Windows assistant that understands spoken Uzbek and runs commands. Python, Whisper, Groq, Gemini
+
+[Code](https://github.com/xojiakbar3031/uzbek-voice-agent)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/xojiakbar3031/audio-to-notes"><img src="assets/audio-to-notes.webp" alt="Audio → Notes"></a>
+
+**Audio → Notes**<br>
+Turns a recording into a transcript, a summary and action items. Next.js, Whisper
+
+[Code](https://github.com/xojiakbar3031/audio-to-notes)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/xojiakbar3031/forex-news-bot"><img src="assets/forex-news-bot.webp" alt="Forex News Bot"></a>
+
+**Forex News Bot**<br>
+Telegram bot that posts US economic releases with forecast and actual figures. Python, pytest
+
+[Code](https://github.com/xojiakbar3031/forex-news-bot)
+
+</td>
+</tr>
+</table>
+
+Also: [City Library Platform](https://github.com/xojiakbar3031/city-library-platform), a library website concept with a catalogue and a staff panel (Next.js, TypeScript).
+
+## What I can build for you
+
+- **Websites:** landing pages, shops and 3D presentations that also work on phones
+- **Telegram:** bots and Mini Apps with payments tracking, admin panels and notifications
+- **AI features:** chat assistants, speech to text, summaries of documents and audio
+
+**Tools:** JavaScript, TypeScript, React, Next.js, Three.js, Tailwind CSS, Python, Whisper, Groq, Gemini, Cloudflare
+
+Have a project in mind? [Write to me on Telegram](https://t.me/FEL1X333).
